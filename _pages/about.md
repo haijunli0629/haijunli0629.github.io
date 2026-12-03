@@ -15,6 +15,8 @@ I defended my Ph.D. dissertation in December, 2025. Before joining UMD in 2022, 
 
 Updates
 ======
+* **Nov. 2026**: I was honored to give an invited guest lecture on *Remote Sensing in Agriculture* for ENV305 (Introduction to Remote Sensing) at Wake Forest University.
+
 * **Aug. 2026**: I presented my poster about national-scale in-season crop mapping at <i>IGARSS 2026</i> in Washington, D.C., USA.
   
 * **May. 2026**: I started as a Postdoctoral Associate with <a href="https://scholar.google.com/citations?user=SIQ6ND4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Dr. Xiaopeng Song</a>, at the Department of Geographical Sciences at UMD.
